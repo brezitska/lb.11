@@ -1,0 +1,74 @@
+
+body {
+    background-color: #eeeeee;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #222222;
+    margin: 30px 5%;
+}
+
+p {
+    text-indent: 40px;
+    text-align: justify;
+    margin-left: 5%;
+    margin-right: 5%;
+    line-height: 1.6;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+    color: #c90000;
+    font-style: normal;
+    font-size: 42px;
+}
+
+h2 {
+    color: #333333;
+    font-style: normal;
+    margin-left: 5%;
+}
+
+nav {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    font-style: normal;
+    font-weight: bold;
+}
+
+a:link {
+    color: green;
+    text-decoration: none;
+}
+
+a:visited {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+a:active {
+    color: blue;
+    text-decoration: none;
+}
+
+.photo {
+    display: block;
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+    margin: 25px auto;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+}
